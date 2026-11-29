@@ -6,15 +6,14 @@ permalink: /
 
 <div class="page-content">
 
-  <div class="hero">
-    <h1 style="text-align: center;">TITLE HOLDER</h1>
-    <p style="text-align: center;">TEXT HOLDER</p>
+  <div style="position: relative; width: 100vw; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; margin-bottom: 24px; overflow: hidden;">
+    <img src="{{ '/classroom.jpg' | relative_url }}" alt="Classroom" style="width: 100%; height: 450px; object-fit: cover; display: block; filter: brightness(0.65);">
+    
+    <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white; width: 90%; max-width: 800px;">
+      <h1 style="margin-bottom: 10px; font-size: 2.5rem; font-weight: bold;">TITLE HOLDER</h1>
+      <p style="font-size: 1.2rem; margin: 0;">TEXT HOLDER</p>
+    </div>
   </div>
-
-  <figure style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw;">
-    <img src="{{ '/classroom.jpg' | relative_url }}" style="width: 100%; height: auto; display: block;">
-    <figcaption style="text-align: center; padding-top: 8px;">test</figcaption>
-  </figure>
 
   <h2>RESEARCH QUESTIONS:</h2>
 
