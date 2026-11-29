@@ -17,22 +17,32 @@ permalink: /Narrative/
 
 ## Data Visualization 1
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/classroom.jpg' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+  <img src="{{ '/DataViz1.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
 </div>
+
+<p>The visualization is a boxplot of test scores across four locale categories from the SEDA dataset of grades 3-8. Each dot represents a district. The placement of each dot is determined by an average of each grade level’s performance above or below the national average in that district. So, a perfectly average district would have a score of 5.5. The four locales are city, rural, suburb, and town. It is important to note that every district counts the same. Small-population rural districts often depend on the test scores of a few students, which may explain some of the extreme scores. The median suburban district performs about a full grade level better than the median city district. Amongst all the locales, suburban districts are the highest for every measure except the lower whisker and lower extreme. The other three locales have only slight differences, despite wide variation. Rural districts have the most extreme low outliers, with a median very close to the grade level line at 5.5. Rural districts have a lesser upper whisker than city districts, and a greater lower whisker than city districts. Notably, city districts have the lowest median of any locale, but the second greatest upper whisker. Town districts have a slightly greater median than city districts, with the tightest distribution of any locale. City and rural districts exhibit modest differences; suburbs stand out. I felt a boxplot was an appropriate visualization for this question because it makes it easy to see the distribution of each locale, and consequently easier to compare them. For such a large dataset with so much variance, boxplots represent the distribution much better than a mean, while still showing outliers. 
+</p>
+
 
 ## Data Visualization 2
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/classroom.jpg' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+  <img src="{{ '/DataViz2.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
 </div>
+
+<p>The visualization shows the regression coefficients of four factors and the Black-white achievement gap for 3-8 graders in the United States, by school district. Bars represent the change in the gap, in grade levels, per one standard deviation increase. Each factor is scaled to standard deviation units before regression, so that they can be compared on one axis. For each factor, the other three are held constant. Black family socioeconomic status has a negative relationship with the gap, meaning the better socioeconomic status of Black families within a school district, the smaller the gap in academic achievement. Democratic vote has almost no relationship with the gap. Unequal school exposure measures how economically disadvantaged the typical Black student’s classmates are compared to the typical white student’s classmates. It is mildly predictive. The strongest predictor is the share of white adults with bachelor's degrees, meaning that the more educated the white population of a district is, the larger the gap between Black and white students' academic achievement. I selected this style of bar chart because it is well suited for regression coefficients. Negative values are easily compared with positive values because the axis places zero in the center.</p>
+
 
 ## Data Visualization 3
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/classroom.jpg' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+  <img src="{{ '/DataViz3.1.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+</div>
+<div style="text-align: center; text-indent: 0; margin: 24px 0;">
+  <img src="{{ '/DataViz3.2.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
 </div>
 
 ## Map
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/classroom.jpg' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+  <img src="{{ '/Map.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
 </div>
 
 ## Timeline:
