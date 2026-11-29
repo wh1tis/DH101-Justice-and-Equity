@@ -11,9 +11,9 @@ permalink: /
     <p style="text-align: center;">TEXT HOLDER</p>
   </div>
 
-  <figure style="margin: 0;">
-  <img src="{{ '/classroom.jpg' | relative_url }}" alt="test" style="width: 100%; height: auto;">
-  <figcaption>test</figcaption>
+  <figure style="width: 100vw; position: relative; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw;">
+    <img src="{{ '/classroom.jpg' | relative_url }}" style="width: 100%; height: auto; display: block;">
+    <figcaption style="text-align: center; padding-top: 8px;">test</figcaption>
   </figure>
 
   <h2>RESEARCH QUESTIONS:</h2>
