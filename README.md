@@ -18,7 +18,7 @@ permalink: /
 <div style="text-align: center; max-width: 720px; margin: 0 auto 48px auto;">
   <h2 style="font-size: 2rem; font-weight: bold; margin-bottom: 16px;">Introduction:</h2>
   <p style="font-size: 1.15rem; line-height: 1.7; color: #333; margin: 0;">
-    TEXT HOLDER
+    Achievement gaps between students of different races and backgrounds remain one of the most persistent questions in American education today. Decades after the civil rights laws ended legal discrimination, differences in school funding, income, and housing still shape how students perform from one district to another. Using data from the Stanford Education Data Archive (SEDA), we examine how race, class, and geography relate to student achievement across the United States. We compare city, suburban, town, and rural districts and look at how the gap between students of different races differs depending on where they live.
   </p>
 </div>
 
