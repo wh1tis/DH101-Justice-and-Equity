@@ -32,13 +32,18 @@ permalink: /Narrative/
 <p>The visualization shows the regression coefficients of four factors and the Black-white achievement gap for 3-8 graders in the United States, by school district. Bars represent the change in the gap, in grade levels, per one standard deviation increase. Each factor is scaled to standard deviation units before regression, so that they can be compared on one axis. For each factor, the other three are held constant. Black family socioeconomic status has a negative relationship with the gap, meaning the better socioeconomic status of Black families within a school district, the smaller the gap in academic achievement. Democratic vote has almost no relationship with the gap. Unequal school exposure measures how economically disadvantaged the typical Black student’s classmates are compared to the typical white student’s classmates. It is mildly predictive. The strongest predictor is the share of white adults with bachelor's degrees, meaning that the more educated the white population of a district is, the larger the gap between Black and white students' academic achievement. I selected this style of bar chart because it is well suited for regression coefficients. Negative values are easily compared with positive values because the axis places zero in the center.</p>
 
 
+
 ## Data Visualization 3
-<div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/DataViz3.1.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+
+<div style="display: flex; gap: 16px; justify-content: center; align-items: center; text-indent: 0; margin: 24px 0;">
+  <div style="flex: 1; min-width: 0;">
+    <img src="{{ '/DataViz3.1.png' | relative_url }}" style="width: 100%; height: auto; display: block;">
+  </div>
+  <div style="flex: 1; min-width: 0;">
+    <img src="{{ '/DataViz3.2.png' | relative_url }}" style="width: 100%; height: auto; display: block;">
+  </div>
 </div>
-<div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/DataViz3.2.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
-</div>
+
 
 ## Map
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
