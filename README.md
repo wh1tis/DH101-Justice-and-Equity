@@ -6,7 +6,7 @@ permalink: /
 
 <div class="page-content">
 
-<div style="position: relative; width: 100vw; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; margin-bottom: 32px; overflow: hidden;">
+<div style="position: relative; width: 100vw; left: 50%; right: 50%; margin-left: -50vw; margin-right: -50vw; margin-bottom: 40px; overflow: hidden;">
   <img src="{{ '/classroom.jpg' | relative_url }}" style="width: 100%; height: 450px; object-fit: cover; display: block; filter: brightness(0.65);">
   <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white; width: 90%; max-width: 800px;">
     <h1 style="margin-bottom: 10px; font-size: 2.5rem; font-weight: bold;">TITLE HOLDER</h1>
@@ -14,7 +14,15 @@ permalink: /
   </div>
 </div>
 
-<h2 style="text-align: center; font-size: 2rem; font-weight: bold; margin-bottom: 20px;">RESEARCH QUESTIONS:</h2>
+<!-- Introduction Section -->
+<div style="text-align: center; max-width: 720px; margin: 0 auto 48px auto;">
+  <h2 style="font-size: 2rem; font-weight: bold; margin-bottom: 16px;">Introduction:</h2>
+  <p style="font-size: 1.15rem; line-height: 1.7; color: #333; margin: 0;">
+    TEXT HOLDER
+  </p>
+</div>
+
+<h2 style="text-align: center; font-size: 2rem; font-weight: bold; margin-bottom: 20px;">Research Questions:</h2>
 
 <div style="display: flex; flex-wrap: wrap; gap: 20px; margin-top: 16px;">
   <div style="position: relative; flex: 1 1 300px; height: 280px; border-radius: 8px; overflow: hidden;">
