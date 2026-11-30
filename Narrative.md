@@ -17,7 +17,7 @@ permalink: /Narrative/
 
 ## Data Visualization 1
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/DataViz1.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+  <img src="{{ '/DataViz1.png' | relative_url }}" alt="Box plot of average district test scores, grades 3–8, by locale. Suburban districts score highest, with a median about one grade level above city districts. City, rural and town medians sit near or just below grade level, and rural districts have the most extreme low outliers." style="max-width: 100%; height: auto; display: inline-block;">
 </div>
 
 <p>The visualization is a boxplot of test scores across four locale categories from the SEDA dataset of grades 3-8. Each dot represents a district. The placement of each dot is determined by an average of each grade level’s performance above or below the national average in that district. So, a perfectly average district would have a score of 5.5. The four locales are city, rural, suburb, and town. It is important to note that every district counts the same. Small-population rural districts often depend on the test scores of a few students, which may explain some of the extreme scores. The median suburban district performs about a full grade level better than the median city district. Amongst all the locales, suburban districts are the highest for every measure except the lower whisker and lower extreme. The other three locales have only slight differences, despite wide variation. Rural districts have the most extreme low outliers, with a median very close to the grade level line at 5.5. Rural districts have a lesser upper whisker than city districts, and a greater lower whisker than city districts. Notably, city districts have the lowest median of any locale, but the second greatest upper whisker. Town districts have a slightly greater median than city districts, with the tightest distribution of any locale. City and rural districts exhibit modest differences; suburbs stand out. I felt a boxplot was an appropriate visualization for this question because it makes it easy to see the distribution of each locale, and consequently easier to compare them. For such a large dataset with so much variance, boxplots represent the distribution much better than a mean, while still showing outliers. 
@@ -26,7 +26,7 @@ permalink: /Narrative/
 
 ## Data Visualization 2
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/DataViz2.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+  <img src="{{ '/DataViz2.png' | relative_url }}" alt="Bar chart of factors predicting the Black-white achievement gap. The share of white adults with a bachelor's degree is the strongest predictor (+0.53), second is unequal school exposure (+0.17). The gap shrinks with higher Black family socioeconomic status (−0.25), and county Democratic vote has minimal effect (−0.08)." style="max-width: 100%; height: auto; display: inline-block;">
 </div>
 
 <p>The visualization shows the regression coefficients of four factors and the Black-white achievement gap for 3-8 graders in the United States, by school district. Bars represent the change in the gap, in grade levels, per one standard deviation increase. Each factor is scaled to standard deviation units before regression, so that they can be compared on one axis. For each factor, the other three are held constant. Black family socioeconomic status has a negative relationship with the gap, meaning the better socioeconomic status of Black families within a school district, the smaller the gap in academic achievement. Democratic vote has almost no relationship with the gap. Unequal school exposure measures how economically disadvantaged the typical Black student’s classmates are compared to the typical white student’s classmates. It is mildly predictive. The strongest predictor is the share of white adults with bachelor's degrees, meaning that the more educated the white population of a district is, the larger the gap between Black and white students' academic achievement. I selected this style of bar chart because it is well suited for regression coefficients. Negative values are easily compared with positive values because the axis places zero in the center.</p>
@@ -37,10 +37,10 @@ permalink: /Narrative/
 
 <div style="display: flex; gap: 16px; justify-content: center; align-items: center; text-indent: 0; margin: 24px 0;">
   <div style="flex: 1; min-width: 0;">
-    <img src="{{ '/DataViz3.1.png' | relative_url }}" style="width: 100%; height: auto; display: block;">
+    <img src="{{ '/DataViz3.1.png' | relative_url }}" alt="Dumbbell chart of average reading/language arts achievement for Black and white students by state. White students score higher in every state shown, and the widest gaps are in Washington, D.C. and Idaho." style="width: 100%; height: auto; display: block;">
   </div>
   <div style="flex: 1; min-width: 0;">
-    <img src="{{ '/DataViz3.2.png' | relative_url }}" style="width: 100%; height: auto; display: block;">
+    <img src="{{ '/DataViz3.2.png' | relative_url }}" alt="Dumbbell chart of average math achievement for Black and white students by state. White students score higher in every state shown, and the widest gaps are in Washington, D.C. and Idaho." style="width: 100%; height: auto; display: block;">
   </div>
 </div>
 
@@ -50,7 +50,7 @@ This dumbbell chart relates to our project because it displays the difference in
 
 ## Map
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
-  <img src="{{ '/Map.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
+  <img src="{{ '/Map.png' | relative_url }}" alt="Map of 2,630 U.S. school districts shaded by the white-Black test score gap, 2009–2019. Nearly every district has a gap. The widest are Berkeley (5.2 grade levels), Atlanta (5.1), Evanston (5.0), and Chapel Hill, Madison and Minneapolis (4.8 each)." style="max-width: 100%; height: auto; display: inline-block;">
 </div>
 <p>This map was built in tableau with SEDA district data pooled over 2009-2019. Coordinates are district center points from the 2019 census boundary. Only districts with at least 5% Black students and 5% white students are represented. We chose this style because districts vary widely by landmass, so rural districts would dominate the map if they were not shrunk to a point. This map demonstrates inequality within school districts, which addresses our theme of justice and equity.
 
