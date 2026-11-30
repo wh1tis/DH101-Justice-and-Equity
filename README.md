@@ -10,7 +10,7 @@ permalink: /
   <img src="{{ '/classroom.jpg' | relative_url }}" style="width: 100%; height: 450px; object-fit: cover; display: block; filter: brightness(0.65);">
   <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center; color: white; width: 90%; max-width: 800px;">
     <h1 style="margin-bottom: 10px; font-size: 2.5rem; font-weight: bold;">Race and Geography in American Primary Education</h1>
-    <p style="font-size: 1.2rem; margin: 0;">A students background has strong predictive power on their educational outcomes. To improve equity in these outcomes, it is important to understand which identities alter outcomes and where their influence is strongest.</p>
+    <p style="font-size: 1.2rem; margin: 0;">A student's background has strong predictive power on their educational outcomes. To improve equity in these outcomes, it is important to understand which identities alter outcomes and where their influence is strongest.</p>
   </div>
 </div>
 
