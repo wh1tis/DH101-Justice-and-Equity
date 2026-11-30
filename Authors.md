@@ -13,7 +13,7 @@ permalink: /Authors/
         <img src="../assets/images/william.jpg" alt="William Whitis" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">William Whitis</h3>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">William Whitis</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
       </div>
     </div>
@@ -24,7 +24,7 @@ permalink: /Authors/
         <img src="../assets/images/sria.jpg" alt="Sria Lee" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Sria Lee</h3>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Sria Lee</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
       </div>
     </div>
@@ -35,7 +35,7 @@ permalink: /Authors/
         <img src="../assets/images/madeline.jpg" alt="Madeline Halloran" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Madeline Halloran</h3>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Madeline Halloran</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
       </div>
     </div>
@@ -46,7 +46,7 @@ permalink: /Authors/
         <img src="../assets/images/atharv.jpg" alt="Atharv Panditrao" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Atharv Panditrao</h3>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Atharv Panditrao</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
       </div>
     </div>
@@ -57,7 +57,7 @@ permalink: /Authors/
         <img src="../assets/images/maya.jpg" alt="Maya Dhillion" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Maya Dhillion</h3>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Maya Dhillion</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
       </div>
     </div>
@@ -68,7 +68,7 @@ permalink: /Authors/
         <img src="../assets/images/emir.jpg" alt="Emir Ramirez" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Emir Ramirez</h3>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Emir Ramirez</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
       </div>
     </div>
