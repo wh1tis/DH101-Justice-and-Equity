@@ -12,7 +12,7 @@ permalink: /Authors/
         <img src="../assets/images/sria.jpg" alt="Sria Lee" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.1); mix-blend-mode: screen; opacity: 0.9; margin: 0;">
       </div>
       <div style="padding: 20px 15px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #222222; margin: 0 0 6px 0;">Sria Lee</h3>
+        <h3 style="font-size: 16px; font-weight: bold; color: #222222; margin: 0 0 6px 0;">William Whitis</h3>
         <p style="font-size: 14px; color: #777777; margin: 0;">fill out role</p>
       </div>
     </div>
@@ -45,7 +45,7 @@ permalink: /Authors/
         <img src="../assets/images/emir.jpg" alt="Emir Ramirez" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.1); mix-blend-mode: screen; opacity: 0.9; margin: 0;">
       </div>
       <div style="padding: 20px 15px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #222222; margin: 0 0 6px 0;">Emir Ramirez</h3>
+        <h3 style="font-size: 16px; font-weight: bold; color: #222222; margin: 0 0 6px 0;">Sria Lee</h3>
         <p style="font-size: 14px; color: #777777; margin: 0;">fill out role</p>
       </div>
     </div>
@@ -67,7 +67,7 @@ permalink: /Authors/
         <img src="../assets/images/william.jpg" alt="William Whitis" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(100%) contrast(1.1); mix-blend-mode: screen; opacity: 0.9; margin: 0;">
       </div>
       <div style="padding: 20px 15px;">
-        <h3 style="font-size: 16px; font-weight: bold; color: #222222; margin: 0 0 6px 0;">William Whitis</h3>
+        <h3 style="font-size: 16px; font-weight: bold; color: #222222; margin: 0 0 6px 0;">Emir Ramirez</h3>
         <p style="font-size: 14px; color: #777777; margin: 0;">fill out role</p>
       </div>
     </div>
