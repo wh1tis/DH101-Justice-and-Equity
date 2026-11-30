@@ -49,6 +49,10 @@ permalink: /Narrative/
 <div style="text-align: center; text-indent: 0; margin: 24px 0;">
   <img src="{{ '/Map.png' | relative_url }}" style="max-width: 100%; height: auto; display: inline-block;">
 </div>
+This map was built in tableau with SEDA district data pooled over 2009-2019. Coordinates are district center points from the 2019 census boundary. Only districts with at least 5% Black students and 5% white students are represented. We chose this style because districts vary widely by landmass, so rural districts would dominate the map if they were not shrunk to a point. This map demonstrates inequality within school districts, which addresses our theme of justice and equity.
+
+The typical gap is 1.8 grade levels and almost every district has a gap between Black and white students. 25 districts have a gap larger than 4 grade levels, with the widest being Berkeley (5.2), Atlanta (5.1), Evanston (5.0), Chapel Hill (4.8), Madison (4.8), and Minneapolis (4.8). Notably, these are mostly university cities scattered across the country. This provides a necessary contrast to standard performance maps. Several of the districts with the largest gaps are high achieving, which obfuscates the inequality present in them. The 5% thresholds ensure the sample size is sufficient, but it excludes districts where inequality is still present.
+
 
 ## Timeline:
 
