@@ -57,7 +57,6 @@ This dumbbell chart relates to our project because it displays the difference in
 The typical gap is 1.8 grade levels and almost every district has a gap between Black and white students. 25 districts have a gap larger than 4 grade levels, with the widest being Berkeley (5.2), Atlanta (5.1), Evanston (5.0), Chapel Hill (4.8), Madison (4.8), and Minneapolis (4.8). Notably, these are mostly university cities scattered across the country. This provides a necessary contrast to standard performance maps. Several of the districts with the largest gaps are high achieving, which obfuscates the inequality present in them. The 5% thresholds ensure the sample size is sufficient, but it excludes districts where inequality is still present.</p>
 
 
-## Timeline
 
 ## Timeline
 
