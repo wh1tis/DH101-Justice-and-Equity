@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Data Critique
-permalink: /Data Critique/
+permalink: /Data-Critique/
 ---
 
 <div style="text-indent: 2em; line-height: 1.7;">
