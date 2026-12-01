@@ -28,7 +28,7 @@ permalink: /
   <div style="position: relative; flex: 1 1 300px; height: 280px; border-radius: 8px; overflow: hidden;">
     <img src="{{ '/question1.jpg' | relative_url }}" alt="Black and white photo of students graduating" style="width: 100%; height: 100%; object-fit: cover; display: block; filter: brightness(0.5);">
     <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 85%; text-align: center; color: white;">
-      <h3 style="margin: 0; font-size: 1.2rem; line-height: 1.5; font-weight: 500;">The gap in performance between Black and White elementary school students is largest in purportedly “progressive” areas, what causes this gap?</h3>
+      <h3 style="margin: 0; font-size: 1.2rem; line-height: 1.5; font-weight: 500;">The gap in performance between Black and White elementary school students is largest in purportedly “progressive” areas; what causes this gap?</h3>
     </div>
   </div>
   <div style="position: relative; flex: 1 1 300px; height: 280px; border-radius: 8px; overflow: hidden;">
