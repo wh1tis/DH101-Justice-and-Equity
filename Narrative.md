@@ -59,11 +59,7 @@ The typical gap is 1.8 grade levels and almost every district has a gap between 
 
 ## Timeline
 
-<iframe
-  title="Timeline of key events in U.S. school segregation and civil rights"
-  src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vS0jVnt-er8ndv3EY9EQbXS7Pws0FyFsNsPNykgjGMgZYg2zrmV_pkRcr7BrIuNSt20wV-04VNaiTcW&font=Default&lang=en&initial_zoom=2&width=100%25&height=650"
-  width="100%"
-  height="650"
-  frameborder="0"
-  allowfullscreen>
-</iframe>
+## Timeline
+
+<iframe title="Timeline of key events in U.S. school segregation and civil rights" src="https://cdn.knightlab.com/libs/timeline3/latest/embed/index.html?source=v2%3A2PACX-1vS0jVnt-er8ndv3EY9EQbXS7Pws0FyFsNsPNykgjGMgZYg2zrmV_pkRcr7BrIuNSt20wV-04VNaiTcW&font=Default&lang=en&initial_zoom=2&width=100%25&height=650" width="100%" height="650" frameborder="0" allowfullscreen></iframe>
+
