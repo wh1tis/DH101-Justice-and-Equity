@@ -54,10 +54,10 @@ permalink: /Authors/
     <!-- Author 5 -->
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
       <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-        <img src="../assets/images/maya.jpg" alt="Maya Dhillion" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+        <img src="../assets/images/maya.jpg" alt="Maya Dhillon" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Maya Dhillion</h2>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Maya Dhillon</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
       </div>
     </div>
