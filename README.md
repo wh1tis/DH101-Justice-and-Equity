@@ -14,7 +14,7 @@ permalink: /
   </div>
 </div>
 
-<!-- Introduction Section -->
+
 <div style="text-align: center; max-width: 720px; margin: 0 auto 48px auto;">
   <h2 style="font-size: 2rem; font-weight: bold; margin-bottom: 16px;">Introduction</h2>
   <p style="font-size: 1.15rem; line-height: 1.7; color: #333; margin: 0;">
