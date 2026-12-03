@@ -4,12 +4,7 @@ title: About
 permalink: /about/
 ---
 
-<style>
-  p {
-    text-indent: 2em;
-    line-height: 1.7;
-  }
-</style>
+<style>p {text-indent: 2em;line-height: 1.7;}</style>
 
 Education in the U.S. has a history of inequality, dating back to the 1600s. This inequality has been perpetuated through factors such as socioeconomic status, segregation, and racism. While this issue has been attempted to be addressed through legislation, many scholars still perceive the U.S. education system as “separate and unequal” (Howell et al., 2). This website takes a deeper look into this inequality. Specifically, our team explores how the gap in performance between Black and white elementary school students is largely predicted by parental education. This gap has been proven to have a significant effect size in education literature, so we are further delving into this predictor and its implications. Throughout our project, we explore the intersectionality of education, generational patterns, and socioeconomic status. 
 
@@ -21,3 +16,6 @@ The original source of our data was already clean, although there were a few bla
 
 ## Presenting 
 This website has been created using GitHub Pages. This decision was made within our team because we found it the easiest to navigate and customize. Our team chose a polished, light theme to make our information and visualizations clearer and more accessible. For most of our visualizations, we used Tableau. This tool allowed us to create many visualization types, ranging from charts to maps. We were able to customize these visualizations through color and form, and we were able to choose accessible, user friendly options. In addition to the Tableau visualizations, our team used a collection of images that further emphasized the information presented.
+
+## Gen AI Use Disclosure
+This website utilized Gemini to create the base template for adding images for the background. It was edited and revised thoroughly in order to fit the specific size and design that the project desired. 
