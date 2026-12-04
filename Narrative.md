@@ -19,7 +19,7 @@ permalink: /Narrative/
 <div style="text-indent: 0; margin: 24px 0;">
   <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
   <tableau-viz id="localeChart"
-    src="https://public.tableau.com/app/profile/will.whitis/viz/AverageSchoolDistrictTestScoresbyLocale/AverageTestScoresbyLocale?publish=yes"
+    src="https://public.tableau.com/views/AverageSchoolDistrictTestScoresbyLocale/AverageTestScoresbyLocale"
     width="100%" height="600"
     toolbar="bottom" hide-tabs>
   </tableau-viz>
