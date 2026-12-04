@@ -37,10 +37,16 @@ permalink: /Narrative/
 
 <div style="display: flex; gap: 16px; justify-content: center; align-items: center; text-indent: 0; margin: 24px 0;">
   <div style="flex: 1; min-width: 0;">
-    <img src="{{ '/DataViz3.1.png' | relative_url }}" alt="Dumbbell chart of average reading/language arts achievement for Black and white students by state. Described below." style="width: 100%; height: auto; display: block;">
+    <iframe 
+      src="{{ '/Black_White_language_achievement.html' | relative_url }}" 
+      style="width: 100%; height: 850px; border: none; display: block;">
+    </iframe>
   </div>
   <div style="flex: 1; min-width: 0;">
-    <img src="{{ '/DataViz3.2.png' | relative_url }}" alt="Dumbbell chart of average math achievement for Black and white students by state. Described below." style="width: 100%; height: auto; display: block;">
+    <iframe 
+      src="{{ '/Black_White_math_achievement.html' | relative_url }}" 
+      style="width: 100%; height: 850px; border: none; display: block;">
+    </iframe>
   </div>
 </div>
 
