@@ -55,7 +55,7 @@ permalink: /Authors/
 
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
       <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-        <img src="/Maya.png" alt="Maya Dhillon" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+       <img src="{{ '/Maya.png' | relative_url }}" alt="Maya Dhillon" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Maya Dhillon</h2>
