@@ -49,13 +49,15 @@ permalink: /Narrative/
 This dumbbell chart relates to our project because it displays the difference in average achievement scores across both subjects and all states. Our research question delves upon the gap between the academic achievement of White and Black students grade three to eight. In some cases, the difference in average achievement scores is extremely high or low. However, in the majority of states, white students perform significantly better. Looking more closely at details like the population or policies of states where the average achievement gap is very small or very large can be a factor in our evaluation of what can potentially be done about the gap in academic achievement.</p>
 
 ## Map: Where the Black-White Gap is Widest
-<script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
 
-<tableau-viz id="gapMap"
-  src="https://public.tableau.com/app/profile/will.whitis/viz/WheretheBlack-Whiteeducationgapislargest2009-2019/Black-Whitegapmap?publish=yes"
-  width="100%" height="700"
-  toolbar="bottom" hide-tabs>
-</tableau-viz>
+<div style="text-indent: 0; margin: 24px 0;">
+  <script type="module" src="https://public.tableau.com/javascripts/api/tableau.embedding.3.latest.min.js"></script>
+  <tableau-viz id="gapMap"
+    src="https://public.tableau.com/views/WheretheBlack-Whiteeducationgapislargest2009-2019/Black-Whitegapmap"
+    width="100%" height="700"
+    toolbar="bottom" hide-tabs>
+  </tableau-viz>
+</div>
 
 <p>This map was built in tableau with SEDA district data pooled over 2009-2019. Coordinates are district center points from the 2019 census boundary. Only districts with at least 5% Black students and 5% white students are represented. We chose this style because districts vary widely by landmass, so rural districts would dominate the map if they were not shrunk to a point. This map demonstrates inequality within school districts, which addresses our theme of justice and equity.
 
