@@ -7,10 +7,9 @@ permalink: /Authors/
 <div style="padding: 30px 0; width: 100%; box-sizing: border-box;">
   <div style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; width: 100%; margin: 0 auto;">
 
-   
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
-        <img src="{{ '/add.png' | relative_url }}" alt="William Whitis" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; height: 280px; overflow: hidden;">
+        <img src="{{ '/add.png' | relative_url }}" alt="William Whitis" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">William Whitis</h2>
@@ -18,10 +17,9 @@ permalink: /Authors/
       </div>
     </div>
 
-  
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
-        <img src="{{ '/add.png' | relative_url }}" alt="Sria Lee" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; height: 280px; overflow: hidden;">
+        <img src="{{ '/add.png' | relative_url }}" alt="Sria Lee" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Sria Lee</h2>
@@ -29,22 +27,19 @@ permalink: /Authors/
       </div>
     </div>
 
-   
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
-         <img src="{{ '/add.png' | relative_url }}" alt="Madeline Halloran" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; height: 280px; overflow: hidden;">
+        <img src="{{ '/add.png' | relative_url }}" alt="Madeline Halloran" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Madeline Halloran</h2>
-        <p style="font-size: 14px; color: #000000; margin: 0;">Hi, I’m Madeline Halloran, and I’m a 4th year majoring in Psychology from Chicago. As my role as Editor, I made sure that all elements of the project were present. Additionally, I helped edit the narrative to correct spelling/grammar errors. Finally, I oversaw that there was a consistent look and style of our project.
-</p>
+        <p style="font-size: 14px; color: #000000; margin: 0;">Hi, I’m Madeline Halloran, and I’m a 4th year majoring in Psychology from Chicago. As my role as Editor, I made sure that all elements of the project were present. Additionally, I helped edit the narrative to correct spelling/grammar errors. Finally, I oversaw that there was a consistent look and style of our project.</p>
       </div>
     </div>
 
- 
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
-         <img src="{{ '/add.png' | relative_url }}" alt="Atharv Panditrao" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; height: 280px; overflow: hidden;">
+        <img src="{{ '/add.png' | relative_url }}" alt="Atharv Panditrao" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Atharv Panditrao</h2>
@@ -52,22 +47,19 @@ permalink: /Authors/
       </div>
     </div>
 
-
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
-       <img src="{{ '/Maya.png' | relative_url }}" alt="Maya Dhillon" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; height: 280px; overflow: hidden;">
+        <img src="{{ '/Maya.png' | relative_url }}" alt="Maya Dhillon" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Maya Dhillon</h2>
-        <p style="font-size: 14px; color: #000000; margin: 0;">Hi‚ my name is Maya Dhillon․ I am a third-year undergraduate majoring in history․ I am originally from Los Angeles but have also lived in Seattle and San Francisco for several years․ In my role as project manager‚ I facilitated collaboration and communication among team members and met project deadlines․ Other contributions to the project include creating maps, data visualizations, and writing parts of our story for the project website․
-</p>
+        <p style="font-size: 14px; color: #000000; margin: 0;">Hi‚ my name is Maya Dhillon․ I am a third-year undergraduate majoring in history․ I am originally from Los Angeles but have also lived in Seattle and San Francisco for several years․ In my role as project manager‚ I facilitated collaboration and communication among team members and met project deadlines․ Other contributions to the project include creating maps, data visualizations, and writing parts of our story for the project website․</p>
       </div>
     </div>
 
-    
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
-         <img src="{{ '/add.png' | relative_url }}" alt="Emir Ramirez" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; height: 280px; overflow: hidden;">
+        <img src="{{ '/add.png' | relative_url }}" alt="Emir Ramirez" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Emir Ramirez</h2>
