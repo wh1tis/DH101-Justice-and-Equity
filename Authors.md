@@ -46,7 +46,8 @@ permalink: /Authors/
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Atharv Panditrao</h2>
-        <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
+        <p style="font-size: 14px; color: #000000; margin: 0;">Hi, my name is Atharv Panditrao. I am a 4th-year and I am majoring in Statistics & Data Science. I am originally from the Bay Area. In my role as Content Developer, I helped oversee the design of the project’s narrative and captions. Additionally, I contributed to the bibliography and About page. 
+</p>
          <a href="add your linked in" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
     </div>
