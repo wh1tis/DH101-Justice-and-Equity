@@ -32,7 +32,7 @@ permalink: /Narrative/
 ## Data Visualization 2: What Predicts a Larger Black-White gap?
 <div style="text-indent: 0; margin: 24px 0;">
   <tableau-viz id="gapPredictors"
-    src="https://public.tableau.com/app/profile/will.whitis/viz/WhatPredictsaLargerGap/Sheet1"
+    src="https://public.tableau.com/views/WhatPredictsaLargerGap/Sheet1"
     width="100%" height="500"
     toolbar="bottom" hide-tabs>
   </tableau-viz>
