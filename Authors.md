@@ -42,7 +42,7 @@ permalink: /Authors/
 
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
       <div style="width: 100%; height: 280px; overflow: hidden;">
-        <img src="{{ '/add.png' | relative_url }}" alt="Atharv Panditrao" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
+        <img src="{{ '/Atharv.png' | relative_url }}" alt="Atharv Panditrao" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Atharv Panditrao</h2>
