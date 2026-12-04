@@ -9,8 +9,8 @@ permalink: /Authors/
 
    
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-        <img src="add image" alt="William Whitis" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
+        <img src="{{ '/add.png' | relative_url }}" alt="William Whitis" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">William Whitis</h2>
@@ -20,8 +20,8 @@ permalink: /Authors/
 
   
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-        <img src="add image.jpg" alt="Sria Lee" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
+        <img src="{{ '/add.png' | relative_url }}" alt="Sria Lee" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Sria Lee</h2>
@@ -31,8 +31,8 @@ permalink: /Authors/
 
    
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-        <img src="add image" alt="Madeline Halloran" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
+         <img src="{{ '/add.png' | relative_url }}" alt="Madeline Halloran" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Madeline Halloran</h2>
@@ -43,8 +43,8 @@ permalink: /Authors/
 
  
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-        <img src=".add image" alt="Atharv Panditrao" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
+         <img src="{{ '/add.png' | relative_url }}" alt="Atharv Panditrao" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Atharv Panditrao</h2>
@@ -54,7 +54,7 @@ permalink: /Authors/
 
 
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
+      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
        <img src="{{ '/Maya.png' | relative_url }}" alt="Maya Dhillon" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
@@ -66,8 +66,8 @@ permalink: /Authors/
 
     
     <div style="background-color: #ffffff; text-align: center; overflow: hidden;">
-      <div style="width: 100%; aspect-ratio: 1 / 1; overflow: hidden;">
-        <img src="add image" alt="Emir Ramirez" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
+      <div style="width: 100%; aspect-ratio: 1 / 3; overflow: hidden;">
+         <img src="{{ '/add.png' | relative_url }}" alt="Emir Ramirez" style="width: 100%; height: 100%; object-fit: cover; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Emir Ramirez</h2>
