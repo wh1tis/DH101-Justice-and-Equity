@@ -14,6 +14,7 @@ permalink: /Authors/
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">William Whitis</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
+         <a href="add your linked in" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
     </div>
 
@@ -24,6 +25,7 @@ permalink: /Authors/
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Sria Lee</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
+        <a href="add your linked in" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
     </div>
 
@@ -34,6 +36,7 @@ permalink: /Authors/
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Madeline Halloran</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">Hi, I’m Madeline Halloran, and I’m a 4th year majoring in Psychology from Chicago. As my role as Editor, I made sure that all elements of the project were present. Additionally, I helped edit the narrative to correct spelling/grammar errors. Finally, I oversaw that there was a consistent look and style of our project.</p>
+         <a href="add your linked in" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
     </div>
 
@@ -44,6 +47,7 @@ permalink: /Authors/
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Atharv Panditrao</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
+         <a href="add your linked in" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
     </div>
 
@@ -54,6 +58,7 @@ permalink: /Authors/
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Maya Dhillon</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">Hi‚ my name is Maya Dhillon․ I am a third-year undergraduate majoring in history․ I am originally from Los Angeles but have also lived in Seattle and San Francisco for several years․ In my role as project manager‚ I facilitated collaboration and communication among team members and met project deadlines․ Other contributions to the project include creating maps, data visualizations, and writing parts of our story for the project website․</p>
+         <a href="add your linked in" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
     </div>
 
@@ -64,6 +69,7 @@ permalink: /Authors/
       <div style="padding: 15px 10px;">
         <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Emir Ramirez</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">fill out role</p>
+         <a href="add your linked in" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
     </div>
 
