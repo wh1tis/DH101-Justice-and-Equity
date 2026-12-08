@@ -12,7 +12,7 @@ permalink: /Authors/
         <img src="{{ '/will.png' | relative_url }}" alt="William Whitis" style="width: 100%; height: 100% !important; object-fit: cover; object-position: top; margin: 0;">
       </div>
       <div style="padding: 15px 10px;">
-        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">William Whitis</h2>
+        <h2 style="font-size: 16px; font-weight: bold; color: #000000; margin: 0 0 6px 0;">Will Whitis</h2>
         <p style="font-size: 14px; color: #000000; margin: 0;">Hi, I'm Will Whitis, a Statistics and Data Science major. In my role as Web Specialist, I built our project website and oversaw its design and structure.</p>
          <a href="https://www.linkedin.com/in/will-whitis-697374286/" target="_blank" rel="noopener noreferrer" style="display: inline-block; margin-top: 10px; font-size: 13px; color: #000000; text-decoration: underline;"> LinkedIn </a>
       </div>
